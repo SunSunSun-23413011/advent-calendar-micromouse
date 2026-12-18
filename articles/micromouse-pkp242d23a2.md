@@ -8,11 +8,13 @@ published: true
 
 この記事は[マイクロマウス学生 Advent Calendar 2026](https://adventar.org/calendars/13526)の12月18日の記事です。
 
+昨日（12月17日）は、クダゴンベさんの[「ライントレースあれこれ」](https://kage-mouse.hatenablog.com/entry/2026/12/17/182442)でした。
+
 ## はじめに
 
 大和大学ものづくり工房に所属している大学4回生です。
 
-[前回の記事](https://github.com/SunSunSun-23413011/advent-calendar-micromouse/blob/main/2026/general/h8-to-esp32/README.md)ではH8マウスを出発点としたESP32マウスの開発について紹介しました。今回は学生大会に向けて行ったモーターの換装と、オリエンタルモーターから提供された薄型ステッピングモーターの駆動について書きたいと思います。
+[一般向けマイクロマウス Advent Calendar 2026に投稿した私の記事](https://github.com/SunSunSun-23413011/advent-calendar-micromouse/blob/main/2026/general/h8-to-esp32/README.md)ではH8マウスを出発点としたESP32マウスの開発について紹介しました。今回は学生大会に向けて行ったモーターの換装と、オリエンタルモーターから提供された薄型ステッピングモーターの駆動について書きたいと思います。
 
 ![モーター換装後の完成機体](/images/micromouse-pkp242d23a2/finished-mouse.webp)
 *学生大会に向けて薄型モーターへ換装した機体*
